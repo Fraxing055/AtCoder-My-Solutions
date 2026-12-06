@@ -11,8 +11,6 @@ for _ in range(Q):
   t, a, b = map(int, input().split())
   T.append(t)
   Query.append([a, b])
-  S.add(a)
-  S.add(b)
 S = sorted(S)
 D = {v : i for i, v in enumerate(S)}
 
